@@ -1,14 +1,14 @@
 # Calendario MCOC · TheShori
 
-Calendario en castellano inspirado en [Norm’s MCOC Calendar](https://www.mcoccalendar.com/), con todos los eventos de su feed público, fichas, imágenes, enlaces, destacados, filtros, calendario mensual y exportación `.ics`.
+Agenda de TheShori MCOC en castellano: eventos, fichas, imágenes, enlaces, destacados, filtros, calendario mensual y exportación `.ics`. Identidad visual verde esmeralda y dorado, adaptada a móvil y escritorio.
 
 ## Sincronización
 
-GitHub Actions consulta `https://www.mcoccalendar.com/json/events.json` cada hora (minuto 17), además de cada cambio en `main` y ejecución manual. Importa todos los grupos, también los futuros y los que aún no tienen fecha. Conserva todos los campos originales. Los horarios originales son UTC y la web los convierte a la zona seleccionada, incluyendo cambios de hora estacionales.
+GitHub Actions consulta el feed público configurado en `scripts/sync.py` cada hora (minuto 17), además de cada cambio en `main` y ejecución manual. Importa todos los grupos, también los futuros y los que aún no tienen fecha. Conserva todos los campos originales. Los horarios originales son UTC y la web los convierte a la zona seleccionada, incluyendo cambios de hora estacionales.
 
 `data/translations.json` contiene las traducciones revisadas y actúa como caché persistente. Los textos nuevos se traducen con el servicio público MyMemory (solo se envía texto público de eventos, sin claves ni datos de visitantes). Tiene cuotas y no garantiza disponibilidad ni terminología oficial. Si falla, se publica el evento original con aviso de traducción pendiente y se reintenta en la siguiente ejecución. Se puede corregir cualquier traducción editando ese archivo.
 
-Las imágenes, ilustraciones de personajes y el resumen mensual se cargan directamente desde el dominio original. Así recogen cambios del creador sin duplicar imágenes. El texto incrustado en imágenes y las páginas externas conservan su idioma original. Si falta una imagen se muestra un icono alternativo.
+Las imágenes e ilustraciones de personajes se cargan desde el proveedor de datos configurado. Así recogen los cambios automáticamente. El texto incrustado en imágenes y las páginas externas conservan su idioma original. Si falta una imagen se muestra un icono alternativo.
 
 Si la fuente devuelve un error, datos vacíos o un formato incompatible, la ejecución falla y se conserva la última publicación válida. La web muestra la última comprobación y avisa si supera las tres horas. Las comprobaciones del navegador cada cinco minutos consultan la última copia publicada; no disparan el sincronizador.
 
@@ -26,6 +26,6 @@ python -m http.server 8000
 
 GitHub Pages debe usar **GitHub Actions** como fuente. El workflow valida, sincroniza, guarda la copia y publica la web. `workflow_dispatch` permite actualizar manualmente desde Actions.
 
-## Créditos
+## Marca y recursos
 
-Fuente editorial e imágenes: Norm’s MCOC Calendar. Versión en castellano: TheShori. Interfaz implementada para este proyecto. No afiliado a Kabam o Marvel. Las marcas, personajes y recursos pertenecen a sus titulares. No se copian formularios, analítica ni credenciales de la web original.
+Interfaz y versión en castellano de TheShori MCOC. Proyecto de fans no afiliado a Kabam o Marvel. Las marcas, personajes y recursos pertenecen a sus titulares. Las direcciones técnicas del proveedor se mantienen en el código para que siga funcionando la sincronización. No se incluyen menciones promocionales al proveedor en la interfaz.
