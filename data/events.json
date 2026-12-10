@@ -1,10 +1,10 @@
 {
   "source": "https://www.mcoccalendar.com/",
   "sourceTimezone": "UTC",
-  "checkedAt": "2026-12-09T13:02:39.402579+00:00",
-  "changedAt": "2026-12-09T12:51:40.512630+00:00",
-  "sourceLastModified": "Tue, 08 Dec 2026 21:37:57 GMT",
-  "count": 48,
+  "checkedAt": "2026-12-10T04:17:14.721546+00:00",
+  "changedAt": "2026-12-10T04:17:14.721546+00:00",
+  "sourceLastModified": "Wed, 09 Dec 2026 21:24:50 GMT",
+  "count": 49,
   "translationPendingCount": 0,
   "events": [
     {
@@ -33,7 +33,7 @@
     },
     {
       "title": "battlegrounds",
-      "subtitle": "Season 44, updated",
+      "subtitle": "Season 44",
       "description": "Extended season with a few updates to deck size and additional rewards",
       "start": "11/25/26",
       "duration": "42d",
@@ -50,10 +50,10 @@
       ],
       "extra": null,
       "time": "18:00",
-      "id": "d4beda452d733d9f",
+      "id": "189f0e444158305f",
       "es": {
         "title": "Campos de batalla",
-        "subtitle": "Temporada 44, actualizada",
+        "subtitle": "Temporada 44",
         "description": "Temporada ampliada con cambios en el tamaño del mazo y recompensas adicionales.",
         "time": "18:00",
         "link": [
@@ -541,6 +541,10 @@
       "class": null,
       "link": [
         {
+          "url": "https://playcontestofchampions.com/news/december-4th-livestream-summary/",
+          "label": "Summary Page"
+        },
+        {
           "url": "https://www.youtube.com/live/umidrBAmTT0?si=BZuOaXwwOwdKGMhy",
           "label": "YouTube Replay"
         }
@@ -554,6 +558,10 @@
         "description": "Sigue la retransmisión mensual de Kabam en YouTube o Twitch.",
         "time": "17:00",
         "link": [
+          {
+            "url": "https://playcontestofchampions.com/news/december-4th-livestream-summary/",
+            "label": "Página de resumen"
+          },
           {
             "url": "https://www.youtube.com/live/umidrBAmTT0?si=BZuOaXwwOwdKGMhy",
             "label": "Ver la repetición en YouTube"
@@ -882,7 +890,12 @@
         "sales"
       ],
       "class": null,
-      "link": [],
+      "link": [
+        {
+          "url": "https://playcontestofchampions.com/news/latverian-vaults-summary/",
+          "label": "Learn more"
+        }
+      ],
       "extra": "pool-banquet",
       "time": "18:00",
       "id": "7d8dfd6e55a12d7a",
@@ -891,7 +904,12 @@
         "subtitle": "Bóvedas de Latveria",
         "description": "Los personajes de la imagen se podrán obtener por distintos medios durante el evento. Habrá fichas de ascensión para todos salvo Fénix Oscura y Punisher.",
         "time": "18:00",
-        "link": []
+        "link": [
+          {
+            "url": "https://playcontestofchampions.com/news/latverian-vaults-summary/",
+            "label": "Más información"
+          }
+        ]
       },
       "translationPending": false
     },
@@ -1280,6 +1298,41 @@
         "description": "Ganador de la Elección del Invocador 2027. Todavía no tiene fecha de lanzamiento confirmada.",
         "time": "Sin fecha confirmada",
         "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "alliance war",
+      "subtitle": "season 72",
+      "description": null,
+      "start": "1/8/27",
+      "duration": null,
+      "image": "aw",
+      "tags": [
+        "alliance",
+        "future"
+      ],
+      "class": null,
+      "link": [
+        {
+          "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
+          "label": "season details"
+        }
+      ],
+      "extra": null,
+      "time": "21:00",
+      "id": "6b817bb1868f408c",
+      "es": {
+        "title": "Guerra de alianzas",
+        "subtitle": "temporada 72",
+        "description": null,
+        "time": "21:00",
+        "link": [
+          {
+            "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
+            "label": "Detalles de la temporada"
+          }
+        ]
       },
       "translationPending": false
     }
