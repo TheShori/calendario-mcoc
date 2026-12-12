@@ -1,10 +1,10 @@
 {
   "source": "https://www.mcoccalendar.com/",
   "sourceTimezone": "UTC",
-  "checkedAt": "2026-12-11T10:56:22.904878+00:00",
-  "changedAt": "2026-12-11T10:56:22.904878+00:00",
-  "sourceLastModified": "Thu, 10 Dec 2026 22:45:32 GMT",
-  "count": 50,
+  "checkedAt": "2026-12-12T04:19:03.316553+00:00",
+  "changedAt": "2026-12-12T04:19:03.316553+00:00",
+  "sourceLastModified": "Fri, 11 Dec 2026 21:22:15 GMT",
+  "count": 51,
   "translationPendingCount": 0,
   "events": [
     {
@@ -1095,7 +1095,7 @@
       "title": "2-star crystal",
       "subtitle": "pool update",
       "description": "A large batch of champions will be added to the 2-Star crystal pool",
-      "start": "coming soon",
+      "start": "12/11/26",
       "duration": null,
       "image": "crystals",
       "tags": [
@@ -1104,13 +1104,13 @@
       "class": null,
       "link": [],
       "extra": null,
-      "time": "December",
-      "id": "680d4b6929ed99e7",
+      "time": "18:00",
+      "id": "8000b175a0a883b5",
       "es": {
         "title": "Cristal de 2 estrellas",
         "subtitle": "Actualización de personajes",
         "description": "Se incorporará un gran grupo de personajes al cristal de 2 estrellas.",
-        "time": "Diciembre",
+        "time": "18:00",
         "link": []
       },
       "translationPending": false
@@ -1136,6 +1136,31 @@
         "subtitle": "En la tienda de resplandor",
         "description": "Se añadirán 3 fichas de ascensión a la tienda de resplandor para cada uno de los personajes de la imagen.",
         "time": "Enero",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "winter soldier",
+      "subtitle": "champion rebuild",
+      "description": "winter soldier will be rebuilt with new abilities and animations, released as a new champion",
+      "start": "coming soon",
+      "duration": null,
+      "image": "winter-soldier",
+      "tags": [
+        "champions",
+        "future"
+      ],
+      "class": "skill",
+      "link": [],
+      "extra": null,
+      "time": "january",
+      "id": "d4a7f1d2638d5c59",
+      "es": {
+        "title": "Soldado de Invierno",
+        "subtitle": "reconstrucción de Champion",
+        "description": "El Soldado de Invierno se rediseñará con nuevas habilidades y animaciones, y se lanzará como un nuevo campeón.",
+        "time": "enero",
         "link": []
       },
       "translationPending": false
