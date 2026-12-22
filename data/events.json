@@ -1,10 +1,10 @@
 {
   "source": "https://www.mcoccalendar.com/",
   "sourceTimezone": "UTC",
-  "checkedAt": "2026-12-22T09:05:04.261656+00:00",
-  "changedAt": "2026-12-19T13:20:58.262974+00:00",
-  "sourceLastModified": "Tue, 22 Dec 2026 09:05:04 GMT",
-  "count": 53,
+  "checkedAt": "2026-12-22T16:55:44.372044+00:00",
+  "changedAt": "2026-12-22T16:55:44.372044+00:00",
+  "sourceLastModified": "Tue, 22 Dec 2026 12:37:39 GMT",
+  "count": 54,
   "translationPendingCount": 0,
   "events": [
     {
@@ -1165,6 +1165,30 @@
       "es": {
         "title": "misiones de alianza",
         "subtitle": "regular",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "alliance rampant evolution",
+      "subtitle": null,
+      "description": null,
+      "start": "12/28/26",
+      "duration": "7d",
+      "image": "aq-ramp",
+      "tags": [
+        "alliance"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "16c00e0c2fe42234",
+      "es": {
+        "title": "Evolución desbocada de alianza",
+        "subtitle": null,
         "description": null,
         "time": "18:00",
         "link": []
