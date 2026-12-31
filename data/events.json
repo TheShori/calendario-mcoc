@@ -1,36 +1,12 @@
 {
   "source": "https://www.mcoccalendar.com/",
   "sourceTimezone": "UTC",
-  "checkedAt": "2026-12-31T06:41:43.307340+00:00",
-  "changedAt": "2026-12-22T16:55:44.372044+00:00",
-  "sourceLastModified": "Sat, 26 Dec 2026 16:38:05 GMT",
-  "count": 54,
+  "checkedAt": "2026-12-31T15:24:09.617076+00:00",
+  "changedAt": "2026-12-31T15:24:09.617076+00:00",
+  "sourceLastModified": "Thu, 31 Dec 2026 15:24:02 GMT",
+  "count": 31,
   "translationPendingCount": 0,
   "events": [
-    {
-      "title": "alliance super season",
-      "subtitle": null,
-      "description": "Focused on playing multiplayer game modes, features ascension tokens for Magneto (House of X)",
-      "start": "11/4/26",
-      "duration": "35d",
-      "image": "magneto-house-of-x",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "13269faaf31d8eb0",
-      "es": {
-        "title": "Supertemporada de alianza",
-        "subtitle": null,
-        "description": "Centrado en los modos multijugador. Incluye fichas de ascensión para Magneto (House of X).",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
     {
       "title": "battlegrounds",
       "subtitle": "Season 44",
@@ -60,48 +36,6 @@
           {
             "url": "https://playcontestofchampions.com/news/battlegrounds-season-44/",
             "label": "Detalles de la temporada"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "beast",
-      "subtitle": "crystals & arena",
-      "description": "Purchase crystals and fight in the arena to get Beast",
-      "start": "11/26/26",
-      "duration": "7d",
-      "image": "beast",
-      "tags": [
-        "champions"
-      ],
-      "class": "mutant",
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/champion-spotlight-beast/",
-          "label": "Champion Page"
-        },
-        {
-          "url": "https://youtu.be/zf6syK9bBW0?si=aKC7pwuI1161zTLg",
-          "label": "Deep Dive"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "94131f662bf4c83d",
-      "es": {
-        "title": "Bestia",
-        "subtitle": "Cristales y arena",
-        "description": "Compra cristales y combate en la arena para conseguir a Bestia.",
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/champion-spotlight-beast/",
-            "label": "Ficha del personaje"
-          },
-          {
-            "url": "https://youtu.be/zf6syK9bBW0?si=aKC7pwuI1161zTLg",
-            "label": "Análisis en profundidad"
           }
         ]
       },
@@ -199,99 +133,6 @@
       "translationPending": false
     },
     {
-      "title": "event quests",
-      "subtitle": "november",
-      "description": null,
-      "start": "11/4/26",
-      "duration": "35d",
-      "image": "eq",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "2540c1780f57e913",
-      "es": {
-        "title": "Misiones de evento",
-        "subtitle": "Noviembre",
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "towers",
-      "subtitle": "monthly cycle",
-      "description": null,
-      "start": "11/4/26",
-      "duration": "28d",
-      "image": "towers",
-      "tags": [
-        "towers"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "c3379b0ba91583bc",
-      "es": {
-        "title": "Torres",
-        "subtitle": "Ciclo mensual",
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "weekly operation",
-      "subtitle": "#5 iron man (infinity war)",
-      "description": "Operation 5 of 9, up to x3 Ascension Tokens for the featured champion, in the order shown below",
-      "start": "11/30/26",
-      "duration": "7d",
-      "image": "iron-man-infinity-war",
-      "tags": [],
-      "class": "tech",
-      "link": [],
-      "extra": "pool-weekly-operations",
-      "time": "18:00",
-      "id": "804364b178de0cbc",
-      "es": {
-        "title": "Operación semanal",
-        "subtitle": "#5 Iron Man (Infinity War)",
-        "description": "Operación 5 de 9. Consigue hasta 3 fichas de ascensión para el personaje destacado, en el orden de la imagen.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "quantum tangle",
-      "subtitle": "offers & sales",
-      "description": "Features Ascension Tokens for 7-Star Medusa, and the release of 7-Star Ghost",
-      "start": "11/20/26",
-      "duration": "14d",
-      "image": "quantum-tangle",
-      "tags": [
-        "sales",
-        "champions"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "92fbe18841717ed0",
-      "es": {
-        "title": "Enredo cuántico",
-        "subtitle": "Ofertas y promociones",
-        "description": "Incluye fichas de ascensión para Medusa de 7 estrellas y el lanzamiento de Fantasma de 7 estrellas.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
       "title": "the reclamation war",
       "subtitle": "Saga Event",
       "description": "Spread across multiple events, features the Victorious 4 champions, 7-Star Doctor Doom, and more detailed in the link above",
@@ -326,140 +167,6 @@
       "translationPending": false
     },
     {
-      "title": "alliance war",
-      "subtitle": "season 71",
-      "description": null,
-      "start": "11/18/26",
-      "duration": "27d",
-      "image": "aw",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/alliance-war-season-71/",
-          "label": "season details"
-        }
-      ],
-      "extra": null,
-      "time": "21:00",
-      "id": "982b99baf936f5c8",
-      "es": {
-        "title": "Guerra de alianzas",
-        "subtitle": "Temporada 71",
-        "description": null,
-        "time": "21:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/alliance-war-season-71/",
-            "label": "Detalles de la temporada"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "alliance rampant evolution",
-      "subtitle": null,
-      "description": null,
-      "start": "11/30/26",
-      "duration": "7d",
-      "image": "aq-ramp",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/alliance-quest-rampant-evolution/",
-          "label": "Learn More"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "3eacd9e8849f1bb6",
-      "es": {
-        "title": "Evolución desbocada de alianza",
-        "subtitle": null,
-        "description": null,
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/alliance-quest-rampant-evolution/",
-            "label": "Más información"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "weekly operation",
-      "subtitle": "#6 captain marvel",
-      "description": "Operation 6 of 9, up to x3 Ascension Tokens for the featured champion, in the order shown below",
-      "start": "12/7/26",
-      "duration": "7d",
-      "image": "captain-marvel",
-      "tags": [],
-      "class": "cosmic",
-      "link": [],
-      "extra": "pool-weekly-operations",
-      "time": "18:00",
-      "id": "6c22cafa9e39544c",
-      "es": {
-        "title": "Operación semanal",
-        "subtitle": "#6 Capitana Marvel",
-        "description": "Operación 6 de 9. Consigue hasta 3 fichas de ascensión para el personaje destacado, en el orden de la imagen.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "weekly operation",
-      "subtitle": "#7 Wong",
-      "description": "Operation 7 of 9, up to x3 Ascension Tokens for the featured champion, in the order shown below",
-      "start": "12/14/26",
-      "duration": "7d",
-      "image": "wong",
-      "tags": [],
-      "class": "mystic",
-      "link": [],
-      "extra": "pool-weekly-operations",
-      "time": "18:00",
-      "id": "9c0fd7a77dba1366",
-      "es": {
-        "title": "Operación semanal",
-        "subtitle": "#7 Wong",
-        "description": "Operación 7 de 9. Consigue hasta 3 fichas de ascensión para el personaje destacado, en el orden de la imagen.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "weekly operation",
-      "subtitle": "#8 The leader",
-      "description": "Operation 8 of 9, up to x3 Ascension Tokens for the featured champion, in the order shown below",
-      "start": "12/21/26",
-      "duration": "7d",
-      "image": "the-leader",
-      "tags": [],
-      "class": "science",
-      "link": [],
-      "extra": "pool-weekly-operations",
-      "time": "18:00",
-      "id": "9d9645327d30f0a9",
-      "es": {
-        "title": "Operación semanal",
-        "subtitle": "#8 El Líder",
-        "description": "Operación 8 de 9. Consigue hasta 3 fichas de ascensión para el personaje destacado, en el orden de la imagen.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
       "title": "weekly operation",
       "subtitle": "#9 captain america (infinity war)",
       "description": "Operation 9 of 9, up to x3 Ascension Tokens for the featured champion, in the order shown below",
@@ -469,150 +176,13 @@
       "tags": [],
       "class": "science",
       "link": [],
-      "extra": "pool-weekly-operations",
+      "extra": "pool-v2-weekly-operations",
       "time": "18:00",
       "id": "fd84478b3eb452e8",
       "es": {
         "title": "Operación semanal",
         "subtitle": "#9 Capitán América (Infinity War)",
         "description": "Operación 9 de 9. Consigue hasta 3 fichas de ascensión para el personaje destacado, en el orden de la imagen.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "titan crystal",
-      "subtitle": "pool update",
-      "description": "The following champions will be entering the pool",
-      "start": "12/8/26",
-      "duration": null,
-      "image": "titan",
-      "tags": [
-        "featured",
-        "champions"
-      ],
-      "class": null,
-      "link": [],
-      "extra": "pool-titan-december",
-      "time": "18:00",
-      "id": "957aa8adf9ecd803",
-      "es": {
-        "title": "Cristal de titán",
-        "subtitle": "Actualización de personajes",
-        "description": "Los personajes de la imagen se incorporarán al cristal.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "7-star crystal",
-      "subtitle": "pool update",
-      "description": "The following champions will be entering the pool",
-      "start": "12/8/26",
-      "duration": null,
-      "image": "7-star",
-      "tags": [
-        "champions"
-      ],
-      "class": null,
-      "link": [],
-      "extra": "pool-basic-december",
-      "time": "18:00",
-      "id": "2bcf93c028cdc21a",
-      "es": {
-        "title": "Cristal de 7 estrellas",
-        "subtitle": "Actualización de personajes",
-        "description": "Los personajes de la imagen se incorporarán al cristal.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "livestream",
-      "subtitle": null,
-      "description": "Watch Kabam's monthly livestream on YouTube or Twitch",
-      "start": "12/4/26",
-      "duration": null,
-      "image": "livestream",
-      "tags": [],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/december-4th-livestream-summary/",
-          "label": "Summary Page"
-        },
-        {
-          "url": "https://www.youtube.com/live/umidrBAmTT0?si=BZuOaXwwOwdKGMhy",
-          "label": "YouTube Replay"
-        }
-      ],
-      "extra": null,
-      "time": "17:00",
-      "id": "a41095e2b77e0c4e",
-      "es": {
-        "title": "Retransmisión en directo",
-        "subtitle": null,
-        "description": "Sigue la retransmisión mensual de Kabam en YouTube o Twitch.",
-        "time": "17:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/december-4th-livestream-summary/",
-            "label": "Página de resumen"
-          },
-          {
-            "url": "https://www.youtube.com/live/umidrBAmTT0?si=BZuOaXwwOwdKGMhy",
-            "label": "Ver la repetición en YouTube"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "towers",
-      "subtitle": "monthly cycle",
-      "description": null,
-      "start": "12/2/26",
-      "duration": "28d",
-      "image": "towers",
-      "tags": [
-        "towers"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "1b8b6a68e08a7510",
-      "es": {
-        "title": "Torres",
-        "subtitle": "Ciclo mensual",
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "radiance store",
-      "subtitle": "limit reset",
-      "description": null,
-      "start": "12/16/26",
-      "duration": null,
-      "image": "radiance",
-      "tags": [
-        "battlegrounds"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "4d4634e9fb4c1fa1",
-      "es": {
-        "title": "Tienda de resplandor",
-        "subtitle": "Reinicio del límite",
-        "description": null,
         "time": "18:00",
         "link": []
       },
@@ -641,195 +211,6 @@
       "translationPending": false
     },
     {
-      "title": "game update",
-      "subtitle": "V60.0",
-      "description": null,
-      "start": "12/7/26",
-      "duration": null,
-      "image": "game-update",
-      "tags": [],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/v60-0-release-notes/",
-          "label": "Release Notes"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "737e556c944236d9",
-      "es": {
-        "title": "Actualización del juego",
-        "subtitle": "V60.0",
-        "description": null,
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/v60-0-release-notes/",
-            "label": "Notas de la actualización"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "doom's dojo",
-      "subtitle": "incursions",
-      "description": "Only the Victorious 4 can be used in this event, with Doctor Doom & Infamous Iron Man as themed bosses",
-      "start": "12/9/26",
-      "duration": "14d",
-      "image": "victorious-4",
-      "tags": [],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/incursions-dooms-dojo/",
-          "label": "event details"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "befd0ea7f1fafce2",
-      "es": {
-        "title": "El dojo de Doom",
-        "subtitle": "Incursiones",
-        "description": "Solo se pueden usar los 4 Victoriosos en este evento. Doctor Doom e Iron Man Infame serán los jefes temáticos.",
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/incursions-dooms-dojo/",
-            "label": "Detalles del evento"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "alliance coliseum",
-      "subtitle": "invisible woman (victorious) boss",
-      "description": "2-Star Doombots will gain buffs and additional tags during this event",
-      "start": "12/8/26",
-      "duration": "6d",
-      "image": "invisible-woman-victorious",
-      "tags": [
-        "coliseum",
-        "alliance"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "f8d4ef17c563fa07",
-      "es": {
-        "title": "Coliseo de alianza",
-        "subtitle": "Jefa: Mujer Invisible (Victoriosa)",
-        "description": "Los Doombots de 2 estrellas recibirán mejoras y etiquetas adicionales durante este evento.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "Bot farm coliseum",
-      "subtitle": "side event",
-      "description": null,
-      "start": "12/16/26",
-      "duration": null,
-      "image": "doombot",
-      "tags": [],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/bot-farm-coliseum/",
-          "label": "event details"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "e35ce6e13cc838e3",
-      "es": {
-        "title": "Coliseo de la granja de bots",
-        "subtitle": "Evento secundario",
-        "description": null,
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/bot-farm-coliseum/",
-            "label": "Detalles del evento"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "victorious 4 factions",
-      "subtitle": "factions assigned",
-      "description": "factions are assigned on this date, but point acquisition starts on December 21st, must be in an alliance by December 7th",
-      "start": "12/14/26",
-      "duration": null,
-      "image": "victorious-4",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "e49e60aa40498555",
-      "es": {
-        "title": "Facciones de los 4 Victoriosos",
-        "subtitle": "Asignación de facciones",
-        "description": "Las facciones se asignan este día, pero los puntos empiezan a obtenerse el 21 de diciembre. Debes estar en una alianza como máximo el 7 de diciembre.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "tier 2 dust (early)",
-      "subtitle": "inventory cap removed",
-      "description": null,
-      "start": "12/8/26",
-      "duration": null,
-      "image": "tier-2-dust",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "bab579b2b98b0e94",
-      "es": {
-        "title": "Polvo de nivel 2 (adelantado)",
-        "subtitle": "Eliminación del límite de inventario",
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "deathless pieces",
-      "subtitle": "reduced cost",
-      "description": "The costs of the deathless piece selectors will be reduced from 5,000 to 2,500 units",
-      "start": "12/21/26",
-      "duration": null,
-      "image": "deathless",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "b138d3ff43ca82cc",
-      "es": {
-        "title": "Fragmentos de los Inmortales",
-        "subtitle": "Coste reducido",
-        "description": "El coste de los selectores de fragmentos de los Inmortales se reducirá de 5000 a 2500 unidades.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
       "title": "holiday sale",
       "subtitle": null,
       "description": "Features bonus units in unit packs, box keys, and ascension tokens for the following champions",
@@ -837,12 +218,11 @@
       "duration": "9d",
       "image": "hercules",
       "tags": [
-        "sales",
-        "featured"
+        "sales"
       ],
       "class": null,
       "link": [],
-      "extra": "pool-ascension-holiday-sale",
+      "extra": "pool-v2-ascension-holiday-sale",
       "time": "18:00",
       "id": "b3caee45eff6120c",
       "es": {
@@ -886,7 +266,6 @@
       "duration": "14d",
       "image": "banquet",
       "tags": [
-        "featured",
         "sales"
       ],
       "class": null,
@@ -900,7 +279,7 @@
           "label": "Full Details"
         }
       ],
-      "extra": "pool-banquet",
+      "extra": "pool-v2-banquet",
       "time": "18:00",
       "id": "7d8dfd6e55a12d7a",
       "es": {
@@ -922,71 +301,6 @@
       "translationPending": false
     },
     {
-      "title": "Doctor Doom (Doomsday)",
-      "subtitle": "champion release",
-      "description": "Doctor Doom (Doomsday) will be available in the banquet milestones and holiday sale",
-      "start": "12/21/26",
-      "duration": null,
-      "image": "doctor-doom-doomsday",
-      "tags": [
-        "champions",
-        "featured"
-      ],
-      "class": "science",
-      "link": [
-        {
-          "url": "https://youtu.be/9MsiLRYb-C8?si=P-JirHAqX7cLGDzH",
-          "label": "Deep Dive"
-        },
-        {
-          "url": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-doomsday/",
-          "label": "Champion Page"
-        }
-      ],
-      "extra": null,
-      "time": "18:00",
-      "id": "3d597de9e00dc9c8",
-      "es": {
-        "title": "Doctor Doom (Doomsday)",
-        "subtitle": "Lanzamiento de personaje",
-        "description": "Doctor Doom (Doomsday) estará disponible en los hitos del Banquete y en las ofertas navideñas.",
-        "time": "18:00",
-        "link": [
-          {
-            "url": "https://youtu.be/9MsiLRYb-C8?si=P-JirHAqX7cLGDzH",
-            "label": "Análisis en profundidad"
-          },
-          {
-            "url": "https://playcontestofchampions.com/news/champion-spotlight-doctor-doom-doomsday/",
-            "label": "Ficha del personaje"
-          }
-        ]
-      },
-      "translationPending": false
-    },
-    {
-      "title": "supply drop",
-      "subtitle": "anniversary",
-      "description": null,
-      "start": "12/11/26",
-      "duration": "10d",
-      "image": "holiday-gift",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "00:00",
-      "id": "af9c8a9974b6ff66",
-      "es": {
-        "title": "Entrega de suministros",
-        "subtitle": "Aniversario",
-        "description": null,
-        "time": "00:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
       "title": "holiday accolades",
       "subtitle": null,
       "description": null,
@@ -1004,169 +318,6 @@
         "subtitle": null,
         "description": null,
         "time": "00:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "Holiday gift",
-      "subtitle": null,
-      "description": null,
-      "start": "12/24/26",
-      "duration": null,
-      "image": "holiday-gift",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "a4f77c31db48856f",
-      "es": {
-        "title": "Regalo navideño",
-        "subtitle": null,
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "champion buffs",
-      "subtitle": null,
-      "description": "The following champions will be getting minor buffs alongside the game update",
-      "start": "12/7/26",
-      "duration": null,
-      "image": "apocalypse",
-      "tags": [
-        "featured",
-        "champions"
-      ],
-      "class": null,
-      "link": [],
-      "extra": "pool-update-buffs",
-      "time": "18:00",
-      "id": "aa0a6d290803ef9f",
-      "es": {
-        "title": "Mejoras de personajes",
-        "subtitle": null,
-        "description": "Los personajes de la imagen recibirán pequeñas mejoras con la actualización del juego.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "Ascension Update",
-      "subtitle": "Levels 3 & 4",
-      "description": "New ascension levels unlock alongside the game update",
-      "start": "12/7/26",
-      "duration": null,
-      "image": "ascension",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "908b09edb09ee7fd",
-      "es": {
-        "title": "Actualización de ascensión",
-        "subtitle": "Niveles 3 y 4",
-        "description": "Los nuevos niveles de ascensión se desbloquean con la actualización del juego.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "livestream",
-      "subtitle": "12-year anniversary",
-      "description": "Watch Kabam's livestream on YouTube or Twitch",
-      "start": "12/11/26",
-      "duration": null,
-      "image": "livestream",
-      "tags": [],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "17:00",
-      "id": "80a2757d3f1694ea",
-      "es": {
-        "title": "Retransmisión en directo",
-        "subtitle": "12.º aniversario",
-        "description": "Mira la retransmisión en directo de Kabam en YouTube o Twitch",
-        "time": "17:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "2-star crystal",
-      "subtitle": "pool update",
-      "description": "A large batch of champions will be added to the 2-Star crystal pool",
-      "start": "12/11/26",
-      "duration": null,
-      "image": "crystals",
-      "tags": [
-        "champions"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "8000b175a0a883b5",
-      "es": {
-        "title": "Cristal de 2 estrellas",
-        "subtitle": "Actualización de personajes",
-        "description": "Se incorporará un gran grupo de personajes al cristal de 2 estrellas.",
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "alliance raids",
-      "subtitle": null,
-      "description": null,
-      "start": "12/14/26",
-      "duration": "7d",
-      "image": "aq-raids",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "4c3b56d35fda145e",
-      "es": {
-        "title": "incursiones de alianza",
-        "subtitle": null,
-        "description": null,
-        "time": "18:00",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "alliance quests",
-      "subtitle": "regular",
-      "description": null,
-      "start": "12/21/26",
-      "duration": "4d",
-      "image": "aq-regular",
-      "tags": [
-        "alliance"
-      ],
-      "class": null,
-      "link": [],
-      "extra": null,
-      "time": "18:00",
-      "id": "bbf67ca20903e1ee",
-      "es": {
-        "title": "misiones de alianza",
-        "subtitle": "regular",
-        "description": null,
-        "time": "18:00",
         "link": []
       },
       "translationPending": false
@@ -1196,6 +347,275 @@
       "translationPending": false
     },
     {
+      "title": "towers",
+      "subtitle": "monthly cycle",
+      "description": null,
+      "start": "12/30/26",
+      "duration": "28d",
+      "image": "towers",
+      "tags": [
+        "towers"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "8cb5e4ffb3fbd882",
+      "es": {
+        "title": "Torres",
+        "subtitle": "Ciclo mensual",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "alliance war",
+      "subtitle": "season 72",
+      "description": null,
+      "start": "1/8/27",
+      "duration": null,
+      "image": "aw",
+      "tags": [
+        "alliance",
+        "future"
+      ],
+      "class": null,
+      "link": [
+        {
+          "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
+          "label": "season details"
+        }
+      ],
+      "extra": null,
+      "time": "21:00",
+      "id": "6b817bb1868f408c",
+      "es": {
+        "title": "Guerra de alianzas",
+        "subtitle": "temporada 72",
+        "description": null,
+        "time": "21:00",
+        "link": [
+          {
+            "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
+            "label": "Detalles de la temporada"
+          }
+        ]
+      },
+      "translationPending": false
+    },
+    {
+      "title": "alliance quests",
+      "subtitle": "regular",
+      "description": null,
+      "start": "1/4/27",
+      "duration": "4d",
+      "image": "aq-regular",
+      "tags": [
+        "alliance"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "5b5218967374725c",
+      "es": {
+        "title": "misiones de alianza",
+        "subtitle": "regular",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "event quests",
+      "subtitle": "january",
+      "description": null,
+      "start": "1/6/27",
+      "duration": null,
+      "image": "eq",
+      "tags": [],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "091492ee65a099c5",
+      "es": {
+        "title": "Misiones de evento",
+        "subtitle": "enero",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "battlegrounds",
+      "subtitle": "season 45",
+      "description": null,
+      "start": "1/13/27",
+      "duration": "28d",
+      "image": "battlegrounds",
+      "tags": [
+        "battlegrounds"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "8bb7bebdd6c50aca",
+      "es": {
+        "title": "Campos de batalla",
+        "subtitle": "Temporada 45",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "radiance store",
+      "subtitle": "limit reset",
+      "description": null,
+      "start": "1/20/27",
+      "duration": null,
+      "image": "radiance",
+      "tags": [
+        "battlegrounds"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "71cc34d27dd32204",
+      "es": {
+        "title": "Tienda de resplandor",
+        "subtitle": "Reinicio del límite",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "towers",
+      "subtitle": "monthly cycle",
+      "description": null,
+      "start": "1/27/27",
+      "duration": "28d",
+      "image": "towers",
+      "tags": [
+        "towers"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "7325f424522b98ef",
+      "es": {
+        "title": "Torres",
+        "subtitle": "Ciclo mensual",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "livestream (tentative)",
+      "subtitle": null,
+      "description": "Watch Kabam's livestream on YouTube or Twitch",
+      "start": "1/4/27",
+      "duration": null,
+      "image": "livestream",
+      "tags": [],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "17:00",
+      "id": "fab2a8ad6d912217",
+      "es": {
+        "title": "Retransmisión en directo (provisional)",
+        "subtitle": null,
+        "description": "Mira la retransmisión en directo de Kabam en YouTube o Twitch",
+        "time": "17:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "game update (tentative)",
+      "subtitle": "V60.1",
+      "description": null,
+      "start": "1/4/27",
+      "duration": null,
+      "image": "game-update",
+      "tags": [],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "7669b19b3a2b1751",
+      "es": {
+        "title": "Actualización del juego (provisional)",
+        "subtitle": "V60.1",
+        "description": null,
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "event towers pt.2",
+      "subtitle": "banquet",
+      "description": "second part of the banquet event towers, containing a piece for Magik (Stellar-Forged)",
+      "start": "1/6/27",
+      "duration": null,
+      "image": "event-towers-banquet",
+      "tags": [
+        "towers"
+      ],
+      "class": null,
+      "link": [],
+      "extra": null,
+      "time": "18:00",
+      "id": "10724feebb8dbcfc",
+      "es": {
+        "title": "Torres de eventos, parte 2",
+        "subtitle": "Banquete",
+        "description": "Segunda parte de las torres del evento del banquete, que contiene una pieza para Magik (forjada por las estrellas)",
+        "time": "18:00",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
+      "title": "magik (stellar-forged)",
+      "subtitle": "all pieces available",
+      "description": "Magik (Stellar-Forged) will be available in the store to purchase with all the pieces collected",
+      "start": "coming soon",
+      "duration": null,
+      "image": "magik-stellar-forged",
+      "tags": [
+        "champions"
+      ],
+      "class": "mutant",
+      "link": [],
+      "extra": null,
+      "time": "january",
+      "id": "33ff3b6527ea1f85",
+      "es": {
+        "title": "Magik (Forjada Estelar)",
+        "subtitle": "Todos los fragmentos disponibles",
+        "description": "Magik (Forjada Estelar) estará disponible en la tienda para adquirirla con todos los fragmentos reunidos.",
+        "time": "enero",
+        "link": []
+      },
+      "translationPending": false
+    },
+    {
       "title": "Ascension tokens",
       "subtitle": "in radiance store",
       "description": "3x Ascension Tokens will be added to the radiance store for the following champions",
@@ -1203,12 +623,11 @@
       "duration": null,
       "image": "black-tarantula",
       "tags": [
-        "champions",
-        "future"
+        "champions"
       ],
       "class": null,
       "link": [],
-      "extra": "pool-ascension-january",
+      "extra": "pool-v2-ascension-january",
       "time": "January",
       "id": "2b48997ca7d00e6c",
       "es": {
@@ -1228,8 +647,7 @@
       "duration": null,
       "image": "winter-soldier",
       "tags": [
-        "champions",
-        "future"
+        "champions"
       ],
       "class": "skill",
       "link": [],
@@ -1253,8 +671,7 @@
       "duration": null,
       "image": "doctor-doom-stellar-forged",
       "tags": [
-        "champions",
-        "future"
+        "champions"
       ],
       "class": "cosmic",
       "link": [
@@ -1281,31 +698,6 @@
       "translationPending": false
     },
     {
-      "title": "magik (stellar-forged)",
-      "subtitle": "all pieces available",
-      "description": "Magik (Stellar-Forged) will be available in the store to purchase with all the pieces collected",
-      "start": "coming soon",
-      "duration": null,
-      "image": "magik-stellar-forged",
-      "tags": [
-        "champions",
-        "future"
-      ],
-      "class": "mutant",
-      "link": [],
-      "extra": null,
-      "time": "January",
-      "id": "33ff3b6527ea1f85",
-      "es": {
-        "title": "Magik (Forjada Estelar)",
-        "subtitle": "Todos los fragmentos disponibles",
-        "description": "Magik (Forjada Estelar) estará disponible en la tienda para adquirirla con todos los fragmentos reunidos.",
-        "time": "Enero",
-        "link": []
-      },
-      "translationPending": false
-    },
-    {
       "title": "super duper box",
       "subtitle": "New ascension box",
       "description": "The sequel duper box will be added containing Ascension Tokens for the following champions",
@@ -1313,12 +705,11 @@
       "duration": null,
       "image": "red-skull",
       "tags": [
-        "champions",
-        "future"
+        "champions"
       ],
       "class": null,
       "link": [],
-      "extra": "pool-super-duper-box",
+      "extra": "pool-v2-super-duper-box",
       "time": "January",
       "id": "1710aa634b8aebc8",
       "es": {
@@ -1391,7 +782,7 @@
       ],
       "class": null,
       "link": [],
-      "extra": "pool-ascension-march",
+      "extra": "pool-v2-ascension-march",
       "time": "March",
       "id": "e647597c90296617",
       "es": {
@@ -1425,41 +816,6 @@
         "description": "Ganador de la Elección del Invocador 2027. Todavía no tiene fecha de lanzamiento confirmada.",
         "time": "Sin fecha confirmada",
         "link": []
-      },
-      "translationPending": false
-    },
-    {
-      "title": "alliance war",
-      "subtitle": "season 72",
-      "description": null,
-      "start": "1/8/27",
-      "duration": null,
-      "image": "aw",
-      "tags": [
-        "alliance",
-        "future"
-      ],
-      "class": null,
-      "link": [
-        {
-          "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
-          "label": "season details"
-        }
-      ],
-      "extra": null,
-      "time": "21:00",
-      "id": "6b817bb1868f408c",
-      "es": {
-        "title": "Guerra de alianzas",
-        "subtitle": "temporada 72",
-        "description": null,
-        "time": "21:00",
-        "link": [
-          {
-            "url": "https://playcontestofchampions.com/news/alliance-war-season-72/",
-            "label": "Detalles de la temporada"
-          }
-        ]
       },
       "translationPending": false
     }
