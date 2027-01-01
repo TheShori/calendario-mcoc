@@ -1,9 +1,9 @@
 {
   "source": "https://www.mcoccalendar.com/",
   "sourceTimezone": "UTC",
-  "checkedAt": "2027-01-01T02:49:02.926771+00:00",
-  "changedAt": "2026-12-31T15:24:09.617076+00:00",
-  "sourceLastModified": "Thu, 31 Dec 2026 15:24:02 GMT",
+  "checkedAt": "2027-01-01T11:19:18.540281+00:00",
+  "changedAt": "2027-01-01T11:19:18.540281+00:00",
+  "sourceLastModified": "Fri, 01 Jan 2027 07:48:19 GMT",
   "count": 31,
   "translationPendingCount": 0,
   "events": [
@@ -527,7 +527,7 @@
       "title": "livestream (tentative)",
       "subtitle": null,
       "description": "Watch Kabam's livestream on YouTube or Twitch",
-      "start": "1/4/27",
+      "start": "1/5/27",
       "duration": null,
       "image": "livestream",
       "tags": [],
@@ -535,7 +535,7 @@
       "link": [],
       "extra": null,
       "time": "17:00",
-      "id": "fab2a8ad6d912217",
+      "id": "c03191546bfe57d1",
       "es": {
         "title": "Retransmisión en directo (provisional)",
         "subtitle": null,
@@ -549,7 +549,7 @@
       "title": "game update (tentative)",
       "subtitle": "V60.1",
       "description": null,
-      "start": "1/4/27",
+      "start": "1/5/27",
       "duration": null,
       "image": "game-update",
       "tags": [],
@@ -557,7 +557,7 @@
       "link": [],
       "extra": null,
       "time": "18:00",
-      "id": "7669b19b3a2b1751",
+      "id": "3d58d6918462f436",
       "es": {
         "title": "Actualización del juego (provisional)",
         "subtitle": "V60.1",
